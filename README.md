@@ -250,8 +250,7 @@ If you use this framework in your research, please cite:
 @misc{maleki2026ambiguity,
   author = {Maleki, Kian},
   title  = {The Ambiguity Range Framework: A Diagnostic Toolkit for Operational Evaluation of Binary Classifiers},
-  year   = {2026},
-  note   = {Manuscript under review}
+  year   = {2026}
 }
 ```
 
